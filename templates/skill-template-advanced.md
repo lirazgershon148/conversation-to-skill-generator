@@ -38,7 +38,7 @@ Before using this skill, ensure:
 
 ## Core Process (High-Level)
 
-### Step 1:
+### Step 1: [Phase Name]
 
 **⚠️ CRITICAL - Context Awareness:**
 
@@ -51,9 +51,6 @@ Before proceeding with this phase, **read the full conversation history**:
 **Never ignore or forget context the user provided earlier in the conversation.**
 
 ---
-
- [Phase Name]
-
 [Brief overview of this phase]
 
 **For detailed instructions, see:** `reference/[relevant-file].md`

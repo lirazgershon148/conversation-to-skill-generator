@@ -47,7 +47,6 @@ Before proceeding with this step, **read the full conversation history**:
 **Never ignore or forget context the user provided earlier in the conversation.**
 
 ---
-
 [Detailed instructions for this step]
 
 **What to do:**

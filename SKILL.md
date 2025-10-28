@@ -6,7 +6,7 @@ description: Analyzes conversations to extract patterns and workflows, then gene
 # Conversation to Skill Generator
 
 **Version:** 2.1.0  
-**Last Updated:** October 27, 2025  
+**Last Updated:** October 28, 2025  
 **Status:** Production Ready
 
 
@@ -86,41 +86,6 @@ Before using this skill, ensure:
 
 For detailed analysis guidance, see: `reference/analysis-framework.md`
 
-## Key Principles
-
-When generating skills, always:
-
-1. **Follow Anthropic Standards**
-   - Read `reference/anthropic-best-practices.md` first
-   - Keep SKILL.md under 500 lines
-   - Use progressive disclosure for complex content
-
-2. **Prioritize Description Quality**
-   - The description field (max 180 chars recommended) is CRITICAL
-   - Must include both "what it does" + "when to use it"
-   - Use specific keywords that trigger activation
-
-3. 3. **Include Context Awareness**
-   - Every skill MUST include Context Awareness Rule in Step 1
-   - This ensures Claude reads full conversation history before acting
-   - Prevents ignoring user's earlier messages or context
-   - Critical for maintaining continuity in conversations
-
-4. **Understand Style Contextually**
-   - Analyze conversation dynamics, not isolated messages
-   - Match the successful communication pattern that emerged
-   - Balance user's voice with clarity (don't sacrifice usability)
-
-5. **Create Evaluation Scenarios**
-   - Before extensive documentation, create 3 test scenarios
-   - See `resources/evaluation-scenarios.md` for examples
-   - Test the skill with varied prompts after creation
-
-6. **Collaborate with User**
-   - Present draft, get feedback, iterate
-   - Make skills feel personalized and relevant
-   - Ensure clarity and usability
-
 ---
 
 ### Step 3: Present Summary for Confirmation
@@ -169,7 +134,7 @@ Based on user confirmation, generate the skill using:
 
 **Quality checks:**
 - Review `reference/quality-checklist.md` before finalizing
--- **⚠️ Ensure Context Awareness Rule is included in Step 1 of generated skill**
+- **⚠️ Ensure Context Awareness Rule is included in Step 1 of generated skill**
 - Ensure description is under 180 characters
 - Verify YAML frontmatter is correct
 - Confirm all file references are one level deep
@@ -225,17 +190,23 @@ When generating skills, always:
    - Must include both "what it does" + "when to use it"
    - Use specific keywords that trigger activation
 
-3. **Understand Style Contextually**
+3. **Include Context Awareness**
+   - Every skill MUST include Context Awareness Rule in Step 1
+   - This ensures Claude reads full conversation history before acting
+   - Prevents ignoring user's earlier messages or context
+   - Critical for maintaining continuity in conversations
+
+4. **Understand Style Contextually**
    - Analyze conversation dynamics, not isolated messages
    - Match the successful communication pattern that emerged
    - Balance user's voice with clarity (don't sacrifice usability)
 
-4. **Create Evaluation Scenarios**
+5. **Create Evaluation Scenarios**
    - Before extensive documentation, create 3 test scenarios
    - See `resources/evaluation-scenarios.md` for examples
    - Test the skill with varied prompts after creation
 
-5. **Collaborate with User**
+6. **Collaborate with User**
    - Present draft, get feedback, iterate
    - Make skills feel personalized and relevant
    - Ensure clarity and usability
